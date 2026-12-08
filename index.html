@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="estilos/dcoptions.css">
+    <link rel="stylesheet" type="text/css" href="estilos/mono-terminal.css">
+    <title data-i18n="meta.title"></title>
+    <script src="js/jquery/jquery-3.7.1.min.js"></script>
+</head>
+
+<body data-theme="mono-terminal">
+
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+
+    <!-- Barra inferior -->
+    <div id="bottom-bar" class="hidden">
+        <div class="bottom-bar-inner">
+            <button type="button" id="btn-options" class="btn-options" aria-expanded="false" aria-controls="options-panel" data-i18n="bar.options"></button>
+            <div id="options-panel" class="options-panel">
+                <div class="options-panel-head">
+                    <span class="options-panel-title" data-i18n="bar.options"></span>
+                    <button type="button" id="btn-options-close" class="btn-options-close" data-i18n-aria-label="bar.closeOptions">×</button>
+                </div>
+                <div class="options-panel-body">
+                    <label class="bar-field" for="lang-select">
+                        <span class="bar-label" data-i18n="bar.language"></span>
+                        <select id="lang-select" data-i18n-title="bar.languageTitle">
+                            <option value="ES">ES</option>
+                            <option value="EN">EN</option>
+                        </select>
+                    </label>
+                    <label class="bar-field" for="region-select">
+                        <span class="bar-label" data-i18n="bar.region"></span>
+                        <select id="region-select" data-i18n-title="bar.regionTitle">
+                            <option value="EN_US">EN_US</option>
+                            <option value="EN_UK">EN_UK</option>
+                            <option value="ES_LAT">ES_LAT</option>
+                            <option value="ES_ES">ES_ES</option>
+                        </select>
+                    </label>
+                    <label class="bar-field" for="quality-select">
+                        <span class="bar-label" data-i18n="bar.quality"></span>
+                        <select id="quality-select" data-i18n-title="bar.qualityTitle">
+                            <option value="lq" selected>LQ</option>
+                            <option value="hq">HQ</option>
+                        </select>
+                    </label>
+                    <label class="bar-field" for="mode-select" id="mode-field">
+                        <span class="bar-label" data-i18n="bar.mode"></span>
+                        <select id="mode-select" data-i18n-title="bar.modeTitle" class="hidden">
+                            <option value="keyboard_normal">keyboard_normal</option>
+                            <option value="keyboard_custom">keyboard_custom</option>
+                        </select>
+                    </label>
+                    <label class="bar-field" for="split-select">
+                        <span class="bar-label" data-i18n="bar.split"></span>
+                        <select id="split-select" data-i18n-title="bar.splitTitle">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3" selected>3</option>
+                        </select>
+                    </label>
+                    <label class="bar-check" data-i18n-title="bar.compactTitle">
+                        <input type="checkbox" id="chk-compact">
+                        <span class="chk-ui"></span>
+                        <span class="bar-check-text" data-i18n="bar.compact"></span>
+                    </label>
+                    <label class="bar-check" data-i18n-title="bar.groupTitle">
+                        <input type="checkbox" id="chk-group-cats" checked>
+                        <span class="chk-ui"></span>
+                        <span class="bar-check-text" data-i18n="bar.group"></span>
+                    </label>
+                </div>
+            </div>
+            <div class="bottom-bar-actions">
+                <button type="button" id="btn-back" class="btn-back" data-i18n="bar.back" data-i18n-title="bar.backTitle"></button>
+                <button type="button" id="btn-save" class="btn-save" data-i18n="bar.save" data-i18n-title="bar.saveTitle"></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="load-form" class="load-form">
+        <div class="load-form-inner">
+            <h1 class="dco-header" data-i18n="load.title"></h1>
+            <p class="load-hint"><span data-i18n="load.hintBefore"></span> <code>dc_options.json</code> <span data-i18n="load.hintAfter"></span></p>
+            <div class="file-label-row">
+                <label class="file-label">
+                    <input type="file" id="file-options" accept=".json,application/json">
+                    <span data-i18n="load.selectFile"></span>
+                </label>
+                <button type="button" class="help-dot" data-i18n-title="load.saveHelp" data-i18n-aria-label="load.saveHelpAria">?</button>
+            </div>
+            <div id="default-picker" class="default-picker hidden">
+                <p class="load-hint" data-i18n="load.defaultHint"></p>
+                <div id="default-list"></div>
+            </div>
+            <button type="button" id="btn-omitir" class="btn-dc" data-i18n="load.skip"></button>
+            <p id="load-status" class="load-status"></p>
+        </div>
+    </div>
+
+    <div id="app" class="hidden">
+        <header>
+            <div class="dco-header">Dead Cells</div>
+            <div class="dco-header dco-h-asig">j4d</div>
+        </header>
+        <main id="acciones-list"></main>
+    </div>
+
+    <div id="key-modal" class="modal hidden" role="dialog" aria-modal="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-panel">
+            <h2 class="modal-title" data-i18n="modal.title"></h2>
+            <p class="modal-hint" data-i18n="modal.hint"></p>
+            <div id="captured-key" class="captured-key" tabindex="0">—</div>
+            <label class="quick-assign">
+                <input type="checkbox" id="chk-quick-assign">
+                <span class="chk-ui"></span>
+                <span data-i18n="modal.quickAssign"></span>
+            </label>
+            <div class="modal-actions">
+                <button type="button" id="btn-key-cancel" class="btn-dc btn-secondary" data-i18n="modal.cancel"></button>
+                <button type="button" id="btn-key-accept" class="btn-dc" disabled data-i18n="modal.accept"></button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-container"></div>
+    <div id="dco-tooltip" class="dco-tooltip" role="tooltip" aria-hidden="true"></div>
+
+    <script src="js/dcoptions.js"></script>
+</body>
+
+</html>

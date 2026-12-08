@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "title": "Dead Cells – Controles"
+  },
+  "load": {
+    "title": "Controles",
+    "hintBefore": "Carga tu",
+    "hintAfter": "para editarlo",
+    "selectFile": "Seleccionar archivo",
+    "defaultHint": "Elegi una configuracion predeterminada:",
+    "skip": "Omitir",
+    "processing": "Procesando configuracion…",
+    "saveHelp": "La configuracion general y las partidas estan en la carpeta 'save' (con la nube de Steam activada en 'remote'). Dentro esta 'dc_options.json'.\n\nSteam:\nC:\\Program Files (x86)\\Steam\\steamapps\\common\\Dead Cells\\save\n\nNube de Steam:\nC:\\Program Files (x86)\\Steam\\userdata\\<ID de usuario>\\588650\\remote\n\nGOG:\nC:\\GOG Games\\Dead Cells\\save\n\nAlternativas:\n<Carpeta del juego>\\Profile\\<ID>\\Saves\n<Carpeta del juego>\\save",
+    "saveHelpAria": "Ayuda: ubicacion de la carpeta save con la configuracion y las partidas"
+  },
+  "bar": {
+    "options": "Opciones",
+    "closeOptions": "Cerrar opciones",
+    "language": "Idioma",
+    "languageTitle": "Idioma de la interfaz",
+    "region": "Region",
+    "regionTitle": "Disposicion de teclado",
+    "quality": "Calidad",
+    "qualityTitle": "Calidad de video",
+    "mode": "Modo",
+    "modeTitle": "Perfil de teclado",
+    "split": "Split",
+    "splitTitle": "Columnas por fila (grid)",
+    "compact": "Compacto",
+    "compactTitle": "Modo compacto (fuente chica, hasta 5 columnas)",
+    "group": "Agrupar",
+    "groupTitle": "Agrupar acciones por categoria",
+    "back": "Volver",
+    "backTitle": "Volver a cargar otra configuracion",
+    "save": "Guardar",
+    "saveTitle": "Descargar configuracion"
+  },
+  "modal": {
+    "title": "Asignar accion",
+    "hint": "Pasa el cursor sobre el area y apreta un boton.",
+    "quickAssign": "Asignaciones rapidas",
+    "cancel": "Cancelar",
+    "accept": "Aceptar"
+  },
+  "action": {
+    "addAssignment": "Agregar asignacion",
+    "removeAssignment": "Quitar asignacion",
+    "unknown": "Accion desconocida",
+    "info": "Info",
+    "altKeys": "Teclas alternativas",
+    "altKeysHold": "Teclas alternativas (mantener)",
+    "altInfo": "Las teclas alternativas requieren configuracion extra dentro del juego.",
+    "altBadgeTitle": "Teclas alternativas — requieren configuracion extra dentro del juego.",
+    "videoUnsupported": "Tu navegador no soporta el video.",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "showSpoiler": "Mostrar spoiler"
+  },
+  "badge": {
+    "hidden": "Oculta",
+    "hiddenTitle": "Accion oculta - solo asignable desde la web, o modificando los archivos del juego (manual).",
+    "alt": "Alt",
+    "spoiler": "Spoiler",
+    "spoilerTitle": "Accion spoiler - la accion se desbloquea en algun punto avanzado del juego, o lo mostrado puede adelantar eventos relevantes."
+  },
+  "spoiler": {
+    "ui_prev_4": "Celulas de Jefe",
+    "ui_next_4": "Celulas de jefe",
+    "homunculus": "Mejora de Homunculo",
+    "activate_5": "NPC Caballera Tutorial",
+    "activate_7": "Runa de Enredaderas",
+    "activate_8": "Runa de Teletransporte"
+  },
+  "key": {
+    "0": "CLICK PRIMARIO",
+    "1": "CLICK SECUNDARIO",
+    "2": "CLICK RUEDITA",
+    "3": "CLICK 4",
+    "4": "CLICK 5",
+    "5": "RUEDA ARRIBA",
+    "6": "RUEDA ABAJO",
+    "8": "BORRAR",
+    "9": "TAB",
+    "13": "ENTER",
+    "16": "SHIFT",
+    "17": "CTRL",
+    "18": "ALT",
+    "19": "PAUSA",
+    "20": "BLOQ MAY",
+    "27": "ESCAPE",
+    "32": "ESPACIO",
+    "33": "RE PaG",
+    "34": "AV PaG",
+    "35": "FIN",
+    "36": "INICIO",
+    "37": "IZQUIERDA",
+    "38": "ARRIBA",
+    "39": "DERECHA",
+    "40": "ABAJO",
+    "45": "INS",
+    "46": "SUPR",
+    "92": "WIN",
+    "93": "APPSKEY",
+    "108": "NUM ENTER",
+    "144": "BLOQ NUM",
+    "145": "BLOQ DESP"
+  },
+  "category": {
+    "movimiento": "movimiento",
+    "mecanicas": "mecanicas",
+    "equipamiento": "equipamiento",
+    "camara": "camara",
+    "mapa": "mapa",
+    "interfaz": "interfaz",
+    "extra": "extra"
+  },
+  "time": {
+    "future": "fecha futura",
+    "ago": "hace {value}",
+    "year": {
+      "one": "anio",
+      "other": "anios"
+    },
+    "month": {
+      "one": "mes",
+      "other": "meses"
+    },
+    "day": {
+      "one": "dia",
+      "other": "dias"
+    }
+  },
+  "toast": {
+    "discarded": "Configuracion descartada. Elegi otra o subi un archivo.",
+    "configLoaded": "Configuracion cargada",
+    "profile": "Perfil: {mode}",
+    "downloadStarted": "Descarga iniciada",
+    "unknownAction": "Accion no listada en acciones.json: {key}",
+    "accionesLoadFailed": "No se pudo cargar acciones.json",
+    "accionInfoLoadFailed": "No se pudo cargar acciones_info ({lang})",
+    "regionUnavailable": "Region {region} no disponible → {normalized}",
+    "regionNotListed": "Region no listada; se usa EN_US",
+    "keyCodesMissing": "Sin key_codes para {region} → ES_ES"
+  },
+  "error": {
+    "buildList": "Error al armar la lista de acciones",
+    "invalidConfig": "Configuracion invalida (no es un objeto JSON)",
+    "noKeyboardSection": "Configuracion sin seccion keyboard / keyboard_normal",
+    "noKeyboardData": "Sin datos de teclado en la configuracion",
+    "applyConfig": "Error al aplicar la configuracion",
+    "defaultLoad": "No se pudo cargar {name}",
+    "defaultsEmpty": "No hay defaults listados.",
+    "invalidJson": "JSON invalido: no se pudo parsear el archivo",
+    "readFile": "Error al leer el archivo"
+  }
+}

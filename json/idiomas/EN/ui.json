@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "title": "Dead Cells – Controls"
+  },
+  "load": {
+    "title": "Controls",
+    "hintBefore": "Load your",
+    "hintAfter": "to edit it",
+    "selectFile": "Select file",
+    "defaultHint": "Choose a default configuration:",
+    "skip": "Skip",
+    "processing": "Processing configuration…",
+    "saveHelp": "The general configuration and saves are in the 'save' folder or, with Steam Cloud enabled, in 'remote'. 'dc_options.json' is inside.\n\nSteam:\nC:\\Program Files (x86)\\Steam\\steamapps\\common\\Dead Cells\\save\n\nSteam Cloud:\nC:\\Program Files (x86)\\Steam\\userdata\\<user ID>\\588650\\remote\n\nGOG:\nC:\\GOG Games\\Dead Cells\\save\n\nAlternatives:\n<Game folder>\\Profile\\<ID>\\Saves\n<Game folder>\\save",
+    "saveHelpAria": "Help: where the save folder with the configuration and saves is"
+  },
+  "bar": {
+    "options": "Options",
+    "closeOptions": "Close options",
+    "language": "Language",
+    "languageTitle": "Interface language",
+    "region": "Region",
+    "regionTitle": "Keyboard layout",
+    "quality": "Quality",
+    "qualityTitle": "Video quality",
+    "mode": "Mode",
+    "modeTitle": "Keyboard profile",
+    "split": "Split",
+    "splitTitle": "Columns per row (grid)",
+    "compact": "Compact",
+    "compactTitle": "Compact mode (small font, up to 5 columns)",
+    "group": "Group",
+    "groupTitle": "Group actions by category",
+    "back": "Back",
+    "backTitle": "Go back to load another configuration",
+    "save": "Save",
+    "saveTitle": "Download configuration"
+  },
+  "modal": {
+    "title": "Assign action",
+    "hint": "Hover over the area and press a button.",
+    "quickAssign": "Quick assignments",
+    "cancel": "Cancel",
+    "accept": "Accept"
+  },
+  "action": {
+    "addAssignment": "Add assignment",
+    "removeAssignment": "Remove assignment",
+    "unknown": "Unknown action",
+    "info": "Info",
+    "altKeys": "Alternative keys",
+    "altKeysHold": "Alternative keys (hold)",
+    "altInfo": "Alternative keys require extra configuration inside the game.",
+    "altBadgeTitle": "Alternative keys — require extra configuration inside the game.",
+    "videoUnsupported": "Your browser does not support the video.",
+    "previous": "Previous",
+    "next": "Next",
+    "showSpoiler": "Show spoiler"
+  },
+  "badge": {
+    "hidden": "Hidden",
+    "hiddenTitle": "Hidden action - only assignable from the web, or by manually modifying the game files.",
+    "alt": "Alt",
+    "spoiler": "Spoiler",
+    "spoilerTitle": "Spoiler action - the action is unlocked at some advanced point in the game, or what is shown may reveal relevant events."
+  },
+  "spoiler": {
+    "ui_prev_4": "Boss Cells",
+    "ui_next_4": "Boss Cells",
+    "homunculus": "Homunculus upgrade",
+    "activate_5": "Tutorial Knight NPC",
+    "activate_7": "Vine Rune",
+    "activate_8": "Teleportation Rune"
+  },
+  "key": {
+    "0": "PRIMARY CLICK",
+    "1": "SECONDARY CLICK",
+    "2": "MIDDLE CLICK",
+    "3": "SIDE CLICK 2",
+    "4": "SIDE CLICK 1",
+    "5": "WHEEL UP",
+    "6": "WHEEL DOWN",
+    "8": "BACKSPACE",
+    "9": "TAB",
+    "13": "ENTER",
+    "16": "SHIFT",
+    "17": "CTRL",
+    "18": "ALT",
+    "19": "PAUSE",
+    "20": "CAPS LOCK",
+    "27": "ESC",
+    "32": "SPACE",
+    "33": "PAGE UP",
+    "34": "PAGE DOWN",
+    "35": "END",
+    "36": "HOME",
+    "37": "LEFT",
+    "38": "UP",
+    "39": "RIGHT",
+    "40": "DOWN",
+    "45": "INSERT",
+    "46": "DELETE",
+    "92": "WINDOWS",
+    "93": "MENU",
+    "108": "NUM ENTER",
+    "144": "NUM LOCK",
+    "145": "SCROLL LOCK"
+  },
+  "category": {
+    "movimiento": "Movement",
+    "mecanicas": "Mechanics",
+    "equipamiento": "Equipment",
+    "camara": "Camera",
+    "mapa": "Map",
+    "interfaz": "Interface",
+    "extra": "Extra"
+  },
+  "time": {
+    "future": "future date",
+    "ago": "{value} ago",
+    "year": {
+      "one": "year",
+      "other": "years"
+    },
+    "month": {
+      "one": "month",
+      "other": "months"
+    },
+    "day": {
+      "one": "day",
+      "other": "days"
+    }
+  },
+  "toast": {
+    "discarded": "Configuration discarded. Choose another file or upload one.",
+    "configLoaded": "Configuration loaded",
+    "profile": "Profile: {mode}",
+    "downloadStarted": "Download started",
+    "unknownAction": "Action not listed in acciones.json: {key}",
+    "accionesLoadFailed": "Could not load acciones.json",
+    "accionInfoLoadFailed": "Could not load acciones_info ({lang})",
+    "regionUnavailable": "Region {region} unavailable → {normalized}",
+    "regionNotListed": "Region not listed; EN_US will be used",
+    "keyCodesMissing": "No key_codes for {region} → ES_ES"
+  },
+  "error": {
+    "buildList": "Error building the action list",
+    "invalidConfig": "Invalid configuration (not a JSON object)",
+    "noKeyboardSection": "Configuration without a keyboard / keyboard_normal section",
+    "noKeyboardData": "No keyboard data in the configuration",
+    "applyConfig": "Error applying the configuration",
+    "defaultLoad": "Could not load {name}",
+    "defaultsEmpty": "No defaults listed.",
+    "invalidJson": "Invalid JSON: could not parse the file",
+    "readFile": "Error reading the file"
+  }
+}

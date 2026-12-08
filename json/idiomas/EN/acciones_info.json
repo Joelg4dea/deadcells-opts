@@ -1,0 +1,362 @@
+{
+  "cam_down": {
+    "titl": "Camera ↓",
+    "summ": "Camera down",
+    "desc": "Move the camera down"
+  },
+  "cam_left": {
+    "titl": "Camera ←",
+    "summ": "Camera left",
+    "desc": "Move the camera left"
+  },
+  "cam_right": {
+    "titl": "Camera →",
+    "summ": "Camera right",
+    "desc": "Move the camera right"
+  },
+  "cam_up": {
+    "titl": "Camera ↑",
+    "summ": "Camera up",
+    "desc": "Move the camera up"
+  },
+  "cancel": {
+    "titl": "Cancel",
+    "summ": "Cancel",
+    "desc": "Cancel or go back in menus"
+  },
+  "dive_attack": {
+    "titl": "Jump attack",
+    "summ": "Down + Jump (mid-air)",
+    "desc": "Down + Jump: jump attack (if in mid-air and not too close to the ground)"
+  },
+  "dodge": {
+    "titl": "Roll",
+    "summ": "Roll",
+    "desc": "Roll with the character (Jump + Roll: mid-air roll)"
+  },
+  "down": {
+    "titl": "Down",
+    "summ": "Crouch",
+    "desc": "Crouch"
+  },
+  "down_2": {
+    "titl": "Climb down",
+    "summ": "Down",
+    "desc": "Down: While on a chain or vine, climb down"
+  },
+  "extra": {
+    "titl": "Extra",
+    "summ": "Extra",
+    "desc": "Extra action / additional context"
+  },
+  "extra_4": {
+    "titl": "Extra (alt.)",
+    "summ": "Extra",
+    "desc": "Variant of the extra action"
+  },
+  "heal": {
+    "titl": "Heal",
+    "summ": "Heal",
+    "desc": "Use the healing flask"
+  },
+  "homunculus": {
+    "titl": "Leave/get back in body",
+    "summ": "Leave/get back in body",
+    "desc": "Leave/get back in body (Homunculus Rune, unlockable rune)"
+  },
+  "jump": {
+    "titl": "Jump",
+    "summ": "Jump",
+    "desc": "Jump with the character"
+  },
+  "jump_down": {
+    "titl": "Drop through platforms",
+    "summ": "Down + Jump",
+    "desc": "Down + Jump: Drop through platforms (if standing on a platform)"
+  },
+  "left": {
+    "titl": "Left",
+    "summ": "Left",
+    "desc": "Move left"
+  },
+  "left_skill": {
+    "titl": "Left Trigger Skill",
+    "summ": "Left skill",
+    "desc": "Use the left trigger skill"
+  },
+  "long_activate": {
+    "titl": "Recycle",
+    "summ": "Recycle",
+    "desc": "Recycle item on the ground (requires recycling upgrade)"
+  },
+  "main_weapon": {
+    "titl": "Main Weapon",
+    "summ": "Main Weapon",
+    "desc": "Attack with the main weapon"
+  },
+  "map": {
+    "titl": "Map",
+    "summ": "Map",
+    "desc": "Open/close the map"
+  },
+  "map_down": {
+    "titl": "Map ↓",
+    "summ": "Map down",
+    "desc": "Scroll down on the map"
+  },
+  "map_down_2": {
+    "titl": "Scroll down",
+    "summ": "Scroll down",
+    "desc": "Scroll down in menus (any menu with a scrollable element)"
+  },
+  "map_focus": {
+    "titl": "Focus player",
+    "summ": "Focus player",
+    "desc": "Focus the player on the map"
+  },
+  "map_left": {
+    "titl": "Map ←",
+    "summ": "Map left",
+    "desc": "Scroll left on the map"
+  },
+  "map_right": {
+    "titl": "Map →",
+    "summ": "Map right",
+    "desc": "Scroll right on the map"
+  },
+  "map_switch": {
+    "titl": "Toggle map",
+    "summ": "Toggle map",
+    "desc": "Toggle map view"
+  },
+  "map_up": {
+    "titl": "Map ↑",
+    "summ": "Map up",
+    "desc": "Scroll up on the map"
+  },
+  "map_up_2": {
+    "titl": "Scroll up",
+    "summ": "Scroll up",
+    "desc": "Scroll up in menus (any menu with a scrollable element)"
+  },
+  "map_zoom_in": {
+    "titl": "Zoom +",
+    "summ": "Zoom in +",
+    "desc": "Zoom in on the map"
+  },
+  "map_zoom_out": {
+    "titl": "Zoom -",
+    "summ": "Zoom out -",
+    "desc": "Zoom out on the map"
+  },
+  "menu": {
+    "titl": "Pause",
+    "summ": "Pause",
+    "desc": "Open the pause menu"
+  },
+  "menu_secondary": {
+    "titl": "Secondary menu",
+    "summ": "Secondary menu",
+    "desc": "Secondary menu / inventory - Doesn't seem to do anything (possible future content, or removed content)"
+  },
+  "right": {
+    "titl": "Right",
+    "summ": "Right",
+    "desc": "Move right"
+  },
+  "right_skill": {
+    "titl": "Right Trigger Skill",
+    "summ": "Right skill",
+    "desc": "Use the right trigger skill"
+  },
+  "side_weapon": {
+    "titl": "Secondary Weapon",
+    "summ": "Secondary Weapon",
+    "desc": "Attack with the secondary weapon"
+  },
+  "ui_next": {
+    "titl": "Next",
+    "summ": "Next challenge ranking",
+    "desc": "Navigate to the next ranking (daily challenge leaderboard)"
+  },
+  "ui_next_2": {
+    "titl": "Next",
+    "summ": "Next section",
+    "desc": "Navigate to the next menu section (custom mode)"
+  },
+  "ui_next_3": {
+    "titl": "Next",
+    "summ": "Next category",
+    "desc": "Navigate to the next category in the equipment menu (custom mode)"
+  },
+  "ui_next_4": {
+    "titl": "Increase",
+    "summ": "Increase difficulty",
+    "desc": "Increase the number of boss cells (difficulty)"
+  },
+  "ui_next_5": {
+    "titl": "Next",
+    "summ": "Next category",
+    "desc": "Navigate to the next category in the mutations menu"
+  },
+  "ui_prev": {
+    "titl": "Previous",
+    "summ": "Previous challenge ranking",
+    "desc": "Navigate to the previous ranking (daily challenge leaderboard)"
+  },
+  "ui_prev_2": {
+    "titl": "Previous",
+    "summ": "Previous section",
+    "desc": "Navigate to the previous menu section (custom mode)"
+  },
+  "ui_prev_3": {
+    "titl": "Previous",
+    "summ": "Previous category",
+    "desc": "Navigate to the previous category in the equipment menu (custom mode)"
+  },
+  "ui_prev_4": {
+    "titl": "Decrease",
+    "summ": "Decrease difficulty",
+    "desc": "Decrease the number of boss cells (difficulty)"
+  },
+  "ui_prev_5": {
+    "titl": "Previous",
+    "summ": "Previous category",
+    "desc": "Navigate to the previous category in the mutations menu"
+  },
+  "ui_swap": {
+    "titl": "Swap weapons",
+    "summ": "Special Action 1",
+    "desc": "Special Action 1: Swap weapons (in pause menu), Change sort order (in the Collector's interface)"
+  },
+  "ui_swap_3": {
+    "titl": "Refresh",
+    "summ": "Refresh scores",
+    "desc": "Refresh scores in the daily challenge leaderboard (table)"
+  },
+  "ui_swap_4": {
+    "titl": "Enable/disable all",
+    "summ": "Enable/disable items",
+    "desc": "Enable/disable items in the equipment menu (custom mode)"
+  },
+  "ui_swap_5": {
+    "titl": "Remove all",
+    "summ": "Remove selected",
+    "desc": "Remove item selection in the equipment menu (custom mode)"
+  },
+  "ui_swap_6": {
+    "titl": "Copy save",
+    "summ": "Copy save file",
+    "desc": "Copy save file (saved games menu)"
+  },
+  "ui_swap_alt": {
+    "titl": "Swap skills",
+    "summ": "Special Action 2",
+    "desc": "Special Action 2: Swap skills (in pause menu), Toggle visibility of unavailable items (in the Collector's interface)"
+  },
+  "ui_swap_alt_2": {
+    "titl": "Store equipment",
+    "summ": "Store in backpack",
+    "desc": "Store equipment in the backpack (while picking up equipment) - Requires unlocking the backpack"
+  },
+  "ui_swap_alt_3": {
+    "titl": "My score",
+    "summ": "My score",
+    "desc": "View personal score in the daily challenge leaderboard (table) [Not shown due to no score]"
+  },
+  "ui_swap_alt_4": {
+    "titl": "Default",
+    "summ": "Reset defaults",
+    "desc": "Reset item selection in the equipment menu (custom mode)"
+  },
+  "ui_swap_alt_5": {
+    "titl": "Increase quality",
+    "summ": "Increase item quality",
+    "desc": "Increase item quality in the equipment menu (custom mode)"
+  },
+  "ui_swap_alt_6": {
+    "titl": "Delete save",
+    "summ": "Delete save file",
+    "desc": "Delete save file (saved games menu)"
+  },
+  "ui_swap_alt_7": {
+    "titl": "Show/hide upgrades",
+    "summ": "Toggle visibility of unavailable items",
+    "desc": "Special Action 2: Toggle visibility of unavailable items in the Collector's interface (show/hide permanent upgrades)"
+  },
+  "ui_swap_bp": {
+    "titl": "Empty Backpack",
+    "summ": "Use/Interact (hold)",
+    "desc": "Empty the backpack by holding Use/Interact (in the equipment menu) - Requires unlocking the backpack"
+  },
+  "up": {
+    "titl": "Up",
+    "summ": "Up",
+    "desc": "Move or aim up"
+  },
+  "up_2": {
+    "titl": "Climb up",
+    "summ": "Up",
+    "desc": "Up: While on a chain or vine, climb up"
+  },
+  "activate": {
+    "titl": "Use/Interact",
+    "summ": "Use/Interact/Empty Backpack (if held down)",
+    "desc": "Open/close doors; empty the backpack when held down"
+  },
+  "activate_2": {
+    "titl": "Pick up",
+    "summ": "Pick up",
+    "desc": "Pick up item"
+  },
+  "activate_3": {
+    "titl": "Pick up",
+    "summ": "Pick up",
+    "desc": "Pick up/consume scroll"
+  },
+  "activate_4": {
+    "titl": "Consume",
+    "summ": "Consume",
+    "desc": "Consume food"
+  },
+  "activate_5": {
+    "titl": "Inspect",
+    "summ": "Inspect",
+    "desc": "Inspect (interaction)"
+  },
+  "activate_6": {
+    "titl": "Use",
+    "summ": "Use",
+    "desc": "Use Teleporter"
+  },
+  "activate_7": {
+    "titl": "Activate",
+    "summ": "Activate vines",
+    "desc": "Activate Vine Rune (unlockable rune)"
+  },
+  "activate_8": {
+    "titl": "Use",
+    "summ": "Use teleportation",
+    "desc": "Use Teleportation Rune (unlockable rune)"
+  },
+  "activate_9_2": {
+    "titl": "Enter",
+    "summ": "Enter",
+    "desc": "Enter the door"
+  },
+  "activate_10": {
+    "titl": "Talk",
+    "summ": "Talk",
+    "desc": "Interact (Talk)"
+  },
+  "activate_11": {
+    "titl": "Talk",
+    "summ": "Talk",
+    "desc": "Interact (Forge)"
+  },
+  "validate": {
+    "titl": "Confirm",
+    "summ": "Confirm",
+    "desc": "Confirm selection in menus"
+  }
+}

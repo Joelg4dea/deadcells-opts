@@ -1,0 +1,362 @@
+{
+  "cam_down": {
+    "titl": "Camara ↓",
+    "summ": "Camara hacia abajo",
+    "desc": "Mover la camara hacia abajo"
+  },
+  "cam_left": {
+    "titl": "Camara ←",
+    "summ": "Camara hacia la izquierda",
+    "desc": "Mover la camara hacia la izquierda"
+  },
+  "cam_right": {
+    "titl": "Camara →",
+    "summ": "Camara hacia la derecha",
+    "desc": "Mover la camara hacia la derecha"
+  },
+  "cam_up": {
+    "titl": "Camara ↑",
+    "summ": "Camara hacia arriba",
+    "desc": "Mover la camara hacia arriba"
+  },
+  "cancel": {
+    "titl": "Cancelar",
+    "summ": "Cancelar",
+    "desc": "Cancelar o volver en menus"
+  },
+  "dive_attack": {
+    "titl": "Ataque en picado",
+    "summ": "Ataque en picado",
+    "desc": "Ataque en picado hacia abajo"
+  },
+  "dodge": {
+    "titl": "Esquivar",
+    "summ": "Esquivar",
+    "desc": "Esquivar o rodar con el personaje"
+  },
+  "down": {
+    "titl": "Abajo",
+    "summ": "Abajo",
+    "desc": "Agacharse"
+  },
+  "down_2": {
+    "titl": "Abajo",
+    "summ": "Abajo",
+    "desc": "Descender en cadenas/ramas"
+  },
+  "extra": {
+    "titl": "Extra",
+    "summ": "Extra",
+    "desc": "Accion extra / contexto adicional"
+  },
+  "extra_4": {
+    "titl": "Extra (alt.)",
+    "summ": "Extra",
+    "desc": "Variante de la accion extra"
+  },
+  "heal": {
+    "titl": "Curarse",
+    "summ": "Curarse",
+    "desc": "Usar frasco de curacion"
+  },
+  "homunculus": {
+    "titl": "Salir del cuerpo",
+    "summ": "Salir del cuerpo",
+    "desc": "Salir del cuerpo, control de homunculo (runa desbloqueable)"
+  },
+  "jump": {
+    "titl": "Saltar",
+    "summ": "Saltar",
+    "desc": "Saltar con el personaje"
+  },
+  "jump_down": {
+    "titl": "Bajar plataforma",
+    "summ": "Bajar plataforma",
+    "desc": "Bajar a traves de plataformas"
+  },
+  "left": {
+    "titl": "Izquierda",
+    "summ": "Izquierda",
+    "desc": "Desplazarse hacia la izquierda"
+  },
+  "left_skill": {
+    "titl": "Habilidad principal",
+    "summ": "Habilidad izquierda",
+    "desc": "Usar la habilidad principal (izquierda)"
+  },
+  "long_activate": {
+    "titl": "Reciclar",
+    "summ": "Reciclar",
+    "desc": "Reciclar objeto del suelo (requiere mejora de reciclaje)"
+  },
+  "main_weapon": {
+    "titl": "Arma principal",
+    "summ": "Arma izquierda",
+    "desc": "Atacar con el arma principal (izquierda)"
+  },
+  "map": {
+    "titl": "Mapa",
+    "summ": "Mapa",
+    "desc": "Abrir/cerrar el mapa"
+  },
+  "map_down": {
+    "titl": "Mapa ↓",
+    "summ": "Mapa abajo",
+    "desc": "Desplazarse hacia abajo en el mapa"
+  },
+  "map_down_2": {
+    "titl": "Desplazar abajo",
+    "summ": "Desplazarse hacia abajo",
+    "desc": "Desplazamiento hacia abajo en los menus (cualquier menu con un elemento scrolleable)"
+  },
+  "map_focus": {
+    "titl": "Enfocar jugador",
+    "summ": "Enfocar jugador",
+    "desc": "Enfocar jugador en el mapa"
+  },
+  "map_left": {
+    "titl": "Mapa ←",
+    "summ": "Mapa izquierda",
+    "desc": "Desplazarse hacia la izquierda en el mapa"
+  },
+  "map_right": {
+    "titl": "Mapa →",
+    "summ": "Mapa derecha",
+    "desc": "Desplazarse hacia la derecha en el mapa"
+  },
+  "map_switch": {
+    "titl": "Alternar mapa",
+    "summ": "Alternar mapa",
+    "desc": "Alternar vista del mapa"
+  },
+  "map_up": {
+    "titl": "Mapa ↑",
+    "summ": "Mapa arriba",
+    "desc": "Desplazarse hacia arriba en el mapa"
+  },
+  "map_up_2": {
+    "titl": "Desplazar arriba",
+    "summ": "Desplazarse hacia arriba",
+    "desc": "Desplazamiento hacia arriba en los menus (cualquier menu con un elemento scrolleable)"
+  },
+  "map_zoom_in": {
+    "titl": "Zoom +",
+    "summ": "Incrementar zoom +",
+    "desc": "Incrementar zoom en el mapa"
+  },
+  "map_zoom_out": {
+    "titl": "Zoom −",
+    "summ": "Disminuir zoom −",
+    "desc": "Disminuir zoom en el mapa"
+  },
+  "menu": {
+    "titl": "Menu",
+    "summ": "Abrir Menu",
+    "desc": "Abrir el menu de pausa"
+  },
+  "menu_secondary": {
+    "titl": "Menu secundario",
+    "summ": "Menu secundario",
+    "desc": "Menu secundario / inventario - No parece hacer nada (posible contenido futuro, o contenido quitado)"
+  },
+  "right": {
+    "titl": "Derecha",
+    "summ": "Derecha",
+    "desc": "Desplazarse hacia la derecha"
+  },
+  "right_skill": {
+    "titl": "Habilidad secundaria",
+    "summ": "Habilidad derecha",
+    "desc": "Usar la habilidad secundaria (derecha)"
+  },
+  "side_weapon": {
+    "titl": "Arma secundaria",
+    "summ": "Arma derecha",
+    "desc": "Atacar con el arma secundaria (derecha)"
+  },
+  "ui_next": {
+    "titl": "Siguiente",
+    "summ": "Siguiente clasificacion de desafios",
+    "desc": "Navegar a la siguiente clasificacion (tabla de desafios diarios)"
+  },
+  "ui_next_2": {
+    "titl": "Siguiente",
+    "summ": "Siguiente seccion",
+    "desc": "Navegar a la siguiente seccion del menu (modo personalizado)"
+  },
+  "ui_next_3": {
+    "titl": "Siguiente",
+    "summ": "Siguiente categoria",
+    "desc": "Navegar a la siguiente categoria del menu de equipo (modo personalizado)"
+  },
+  "ui_next_4": {
+    "titl": "Incrementar",
+    "summ": "Incrementar dificultad",
+    "desc": "Incrementar cantidad de celulas de jefe (dificultad)"
+  },
+  "ui_next_5": {
+    "titl": "Siguiente",
+    "summ": "Siguiente categoria",
+    "desc": "Navegar a la siguiente categoria del menu de mutaciones"
+  },
+  "ui_prev": {
+    "titl": "Anterior",
+    "summ": "Clasificacion anterior de desafios",
+    "desc": "Navegar a la clasificacion anterior (tabla de desafios diarios)"
+  },
+  "ui_prev_2": {
+    "titl": "Anterior",
+    "summ": "Seccion anterior",
+    "desc": "Navegar a la seccion anterior del menu (modo personalizado)"
+  },
+  "ui_prev_3": {
+    "titl": "Anterior",
+    "summ": "Categoria anterior",
+    "desc": "Navegar a la categoria anterior del menu de equipo (modo personalizado)"
+  },
+  "ui_prev_4": {
+    "titl": "Disminuir",
+    "summ": "Disminuir dificultad",
+    "desc": "Disminuir cantidad de celulas de jefe (dificultad)"
+  },
+  "ui_prev_5": {
+    "titl": "Anterior",
+    "summ": "Categoria anterior",
+    "desc": "Navegar a la categoria anterior del menu de mutaciones"
+  },
+  "ui_swap": {
+    "titl": "Intercambiar armas",
+    "summ": "Intercambiar armas",
+    "desc": "Intercambiar posicioon de las armas (desde el menu de equipo)"
+  },
+  "ui_swap_3": {
+    "titl": "Actualizar",
+    "summ": "Actualizar puntuaciones",
+    "desc": "Actualizar puntuaciones en la clasificacion de desafios diarios (tabla)"
+  },
+  "ui_swap_4": {
+    "titl": "Des/habilitar todo",
+    "summ": "Des/habilitar objetos",
+    "desc": "Habilitar/Deshabilitar objetos del menu de equipo (modo personalizado)"
+  },
+  "ui_swap_5": {
+    "titl": "Eliminar todo",
+    "summ": "Eliminar seleccionados",
+    "desc": "Eliminar seleccion de objetos del menu de equipo (modo personalizado)"
+  },
+  "ui_swap_6": {
+    "titl": "Copiar partida",
+    "summ": "Copiar partida guardada",
+    "desc": "Copiar partida guardada (menu de partidas guardadas)"
+  },
+  "ui_swap_alt": {
+    "titl": "Intercambiar habilidades",
+    "summ": "Intercambiar habilidades",
+    "desc": "Intercambiar posicioon de las habilidades (desde el menu de equipo)"
+  },
+  "ui_swap_alt_2": {
+    "titl": "Guardar equipo",
+    "summ": "Guardar en la mochila",
+    "desc": "Guardar equipo en la mochila (mientras toma el equipo) - Requiere desbloquear mochila"
+  },
+  "ui_swap_alt_3": {
+    "titl": "Mi puntuacion",
+    "summ": "Mi puntuacion",
+    "desc": "Ver puntuacion personal en la clasificacion de desafios diarios (tabla) [No mostrado por falta de puntuacion]"
+  },
+  "ui_swap_alt_4": {
+    "titl": "Predeterminado",
+    "summ": "Reestablecer predeterminados",
+    "desc": "Reestablecer seleccion de objetos del menu de equipo (modo personalizado)"
+  },
+  "ui_swap_alt_5": {
+    "titl": "Incrementar calidad",
+    "summ": "Incrementar calidad del objeto",
+    "desc": "Incrementar calidad del objeto en menu de equipo (modo personalizado)"
+  },
+  "ui_swap_alt_6": {
+    "titl": "Borrar partida",
+    "summ": "Borrar partida guardada",
+    "desc": "Borrar partida guardada (menu de partidas guardadas)"
+  },
+  "ui_swap_alt_7": {
+    "titl": "Mostrar/ocultar mejoras",
+    "summ": "Mostrar/ocultar mejoras",
+    "desc": "Mostrar/ocultar mejoras permanentes obtenidas del menu de coleccion"
+  },
+  "ui_swap_bp": {
+    "titl": "Sacar equipo",
+    "summ": "Sacar de la mochila",
+    "desc": "Sacar equipo de la mochila (desde el menu de equipo) - Requiere desbloquear mochila"
+  },
+  "up": {
+    "titl": "Arriba",
+    "summ": "Arriba",
+    "desc": "Desplazarse o apuntar hacia arriba"
+  },
+  "up_2": {
+    "titl": "Arriba",
+    "summ": "Arriba",
+    "desc": "Ascender en cadenas/ramas"
+  },
+  "activate": {
+    "titl": "Interactuar",
+    "summ": "Interactuar con puerta",
+    "desc": "Abrir/cerrar puertas"
+  },
+  "activate_2": {
+    "titl": "Tomar",
+    "summ": "Tomar",
+    "desc": "Tomar objeto"
+  },
+  "activate_3": {
+    "titl": "Tomar",
+    "summ": "Tomar",
+    "desc": "Tomar/consumir pergamino"
+  },
+  "activate_4": {
+    "titl": "Consumir",
+    "summ": "Consumir",
+    "desc": "Consumir alimento"
+  },
+  "activate_5": {
+    "titl": "Examinar",
+    "summ": "Examinar",
+    "desc": "Examinar (interaccion)"
+  },
+  "activate_6": {
+    "titl": "Usar",
+    "summ": "Usar",
+    "desc": "Usar Teletransportador"
+  },
+  "activate_7": {
+    "titl": "Activar",
+    "summ": "Activar enredaderas",
+    "desc": "Activar runa de enredaderas (runa desbloqueable)"
+  },
+  "activate_8": {
+    "titl": "Usar",
+    "summ": "Usar teletransportacion",
+    "desc": "Usar runa de teletransportacion (runa desbloqueable)"
+  },
+  "activate_9_2": {
+    "titl": "Ingresar",
+    "summ": "Ingresar",
+    "desc": "Ingresar a la puerta"
+  },
+  "activate_10": {
+    "titl": "Hablar",
+    "summ": "Hablar",
+    "desc": "Interactuar (Hablar)"
+  },
+  "activate_11": {
+    "titl": "Hablar",
+    "summ": "Hablar",
+    "desc": "Interactuar (Forjar)"
+  },
+  "validate": {
+    "titl": "Confirmar",
+    "summ": "Confirmar",
+    "desc": "Confirmar seleccion en menus"
+  }
+}

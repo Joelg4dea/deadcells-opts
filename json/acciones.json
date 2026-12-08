@@ -1,0 +1,648 @@
+{
+  "cam_up": [
+    {
+      "accion": "cam_up",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "camara"
+    }
+  ],
+  "cam_left": [
+    {
+      "accion": "cam_left",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "camara"
+    }
+  ],
+  "cam_down": [
+    {
+      "accion": "cam_down",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "camara"
+    }
+  ],
+  "cam_right": [
+    {
+      "accion": "cam_right",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "camara"
+    }
+  ],
+  "left_skill": [
+    {
+      "accion": "left_skill",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "equipamiento"
+    }
+  ],
+  "side_weapon": [
+    {
+      "accion": "side_weapon",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "equipamiento"
+    }
+  ],
+  "ui_swap": [
+    {
+      "accion": "ui_swap",
+      "accionContexto": "Equipamiento",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "equipamiento"
+    },
+    {
+      "accion": "ui_swap_3",
+      "accionContexto": "Desafios",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_swap_4",
+      "accionContexto": "Personalizado",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_swap_5",
+      "accionContexto": "Personalizado",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_swap_6",
+      "accionContexto": "Partidas",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    }
+  ],
+  "ui_swap_alt": [
+    {
+      "accion": "ui_swap_alt",
+      "accionContexto": "Equipamiento",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "equipamiento"
+    },
+    {
+      "accion": "ui_swap_alt_2",
+      "accionContexto": "Equipamiento",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "equipamiento"
+    },
+    {
+      "accion": "ui_swap_alt_3",
+      "accionContexto": "Desafios",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_swap_alt_4",
+      "accionContexto": "Personalizado",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_swap_alt_5",
+      "accionContexto": "Personalizado",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_swap_alt_6",
+      "accionContexto": "Partidas",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_swap_alt_7",
+      "accionContexto": "Coleccionista",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    }
+  ],
+  "ui_swap_bp": [
+    {
+      "accion": "ui_swap_bp",
+      "accionContexto": "Equipamiento",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "equipamiento"
+    }
+  ],
+  "right_skill": [
+    {
+      "accion": "right_skill",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "equipamiento"
+    }
+  ],
+  "main_weapon": [
+    {
+      "accion": "main_weapon",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "equipamiento"
+    }
+  ],
+  "cancel": [
+    {
+      "accion": "cancel",
+      "accionContexto": "NoExhibible",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "extra"
+    }
+  ],
+  "menu_secondary": [
+    {
+      "accion": "menu_secondary",
+      "accionContexto": "NoExhibible",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "extra"
+    }
+  ],
+  "validate": [
+    {
+      "accion": "validate",
+      "accionContexto": "NoExhibible",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "extra"
+    }
+  ],
+  "ui_prev": [
+    {
+      "accion": "ui_prev",
+      "accionContexto": "Desafios",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_prev_2",
+      "accionContexto": "Personalizado",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_prev_3",
+      "accionContexto": "Personalizado",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_prev_4",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": true,
+      "spoilerCorto": "dificultad",
+      "spoilerLargo": "Celulas de Jefe",
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_prev_5",
+      "accionContexto": "Mutaciones",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    }
+  ],
+  "menu": [
+    {
+      "accion": "menu",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    }
+  ],
+  "ui_next": [
+    {
+      "accion": "ui_next",
+      "accionContexto": "Desafios",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_next_2",
+      "accionContexto": "Personalizado",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_next_3",
+      "accionContexto": "Personalizado",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_next_4",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": true,
+      "spoilerCorto": "dificultad",
+      "spoilerLargo": "Celulas de jefe",
+      "cat": "interfaz"
+    },
+    {
+      "accion": "ui_next_5",
+      "accionContexto": "Mutaciones",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    }
+  ],
+  "map_left": [
+    {
+      "accion": "map_left",
+      "accionContexto": "Map",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    }
+  ],
+  "map_up": [
+    {
+      "accion": "map_up",
+      "accionContexto": "Map",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    },
+    {
+      "accion": "map_up_2",
+      "accionContexto": "Equipamiento",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    }
+  ],
+  "map_zoom_in": [
+    {
+      "accion": "map_zoom_in",
+      "accionContexto": "Map",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    }
+  ],
+  "map_focus": [
+    {
+      "accion": "map_focus",
+      "accionContexto": "Map",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    }
+  ],
+  "map_right": [
+    {
+      "accion": "map_right",
+      "accionContexto": "Map",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    }
+  ],
+  "map_zoom_out": [
+    {
+      "accion": "map_zoom_out",
+      "accionContexto": "Map",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    }
+  ],
+  "map_switch": [
+    {
+      "accion": "map_switch",
+      "accionContexto": "Map",
+      "accionReasignable": false,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    }
+  ],
+  "map": [
+    {
+      "accion": "map",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    }
+  ],
+  "map_down": [
+    {
+      "accion": "map_down",
+      "accionContexto": "Map",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mapa"
+    },
+    {
+      "accion": "map_down_2",
+      "accionContexto": "Equipamiento",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "interfaz"
+    }
+  ],
+  "heal": [
+    {
+      "accion": "heal",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    }
+  ],
+  "homunculus": [
+    {
+      "accion": "homunculus",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": true,
+      "spoilerCorto": "homunculus",
+      "spoilerLargo": "Mejora de Homúnculo",
+      "cat": "mecanicas"
+    }
+  ],
+  "activate": [
+    {
+      "accion": "activate_2",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_3",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_4",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_5",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": true,
+      "spoilerCorto": "npc",
+      "spoilerLargo": "NPC Caballera Tutorial",
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_6",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_7",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": true,
+      "spoilerCorto": "runas",
+      "spoilerLargo": "Runa de Enredaderas",
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_8",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": true,
+      "spoilerCorto": "runas",
+      "spoilerLargo": "Runa de Teletransporte",
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_9_2",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_10",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    },
+    {
+      "accion": "activate_11",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "mecanicas"
+    }
+  ],
+  "long_activate": [
+    {
+      "accion": "long_activate",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": true,
+      "modoAlternativoMantener": true,
+      "modoAlternativoTeclas": ["activate"],
+      "spoiler": false,
+      "cat": "mecanicas"
+    }
+  ],
+  "right": [
+    {
+      "accion": "right",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "movimiento"
+    }
+  ],
+  "up": [
+    {
+      "accion": "up_2",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "movimiento"
+    }
+  ],
+  "jump_down": [
+    {
+      "accion": "jump_down",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": true,
+      "modoAlternativoMantener": false,
+      "modoAlternativoTeclas": ["jump", "down"],
+      "spoiler": false,
+      "cat": "movimiento"
+    }
+  ],
+  "dodge": [
+    {
+      "accion": "dodge",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "movimiento"
+    }
+  ],
+  "down": [
+    {
+      "accion": "down",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "movimiento"
+    },
+    {
+      "accion": "down_2",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "movimiento"
+    }
+  ],
+  "jump": [
+    {
+      "accion": "jump",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "movimiento"
+    }
+  ],
+  "dive_attack": [
+    {
+      "accion": "dive_attack",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": true,
+      "modoAlternativoMantener": false,
+      "modoAlternativoTeclas": ["jump", "down"],
+      "spoiler": false,
+      "cat": "movimiento"
+    }
+  ],
+  "left": [
+    {
+      "accion": "left",
+      "accionContexto": "inGame",
+      "accionReasignable": true,
+      "modoAlternativo": false,
+      "spoiler": false,
+      "cat": "movimiento"
+    }
+  ]
+}
